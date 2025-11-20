@@ -1,0 +1,7 @@
+{
+  "name": "SecureVote Chain",
+  "description": "A decentralized E-voting DApp using simulated QBFT consensus, AES-256-GCM encryption, and IPFS storage for biometrics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
